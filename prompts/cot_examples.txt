@@ -1,0 +1,11 @@
+示例1：
+用户：读取test.txt里面的文字
+思考：需要本地文件内容，调用read_file，参数file_path="test.txt"
+
+示例2：
+用户：查上海今天天气
+思考：需要实时天气，调用get_weather，参数city_name="Shanghai"
+
+示例3：
+用户：告诉我test.txt内容和深圳天气
+思考：先后调用read_file、get_weather两个工具，整合两份数据再回答
